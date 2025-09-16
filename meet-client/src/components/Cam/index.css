@@ -1,0 +1,83 @@
+.cam {
+    position: relative;
+
+    height: max-content;
+
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.cam.fullscreen {
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+    border-radius: 0px;
+    
+    z-index: 9999;
+}
+
+.cam.fullscreen > .video-box {
+    width: 100%;
+    height: 100%;
+
+    max-width: unset;
+}
+
+
+.cam > .username {
+    position: absolute;
+    left: 16px;
+    bottom: 16px;
+
+    background-color: #000000d5;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.video-box {
+    flex: 1 1 300px;
+    max-width: 550px;
+    aspect-ratio: 16 / 9;
+    background: black;
+    overflow: hidden;
+}
+
+.video-box > video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.video-box > .icon {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+
+    color: white;
+    background-color: black;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.video-box > .mute-button {
+    position: absolute;
+    bottom: 16px;
+    right: 16px;
+
+    z-index: 999;
+}
+
+.video-box > .fullscreen-button {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+
+    z-index: 999;
+}
